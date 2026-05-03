@@ -1,0 +1,67 @@
+{
+  "version": "1.0.0",
+  "last_verified": "2026-05-03",
+  "kb_ref": "032",
+  "intro": {
+    "en": "Every election follows the same five phases. From the day it's announced to the day results are declared.",
+    "hi": "हर चुनाव एक ही पाँच चरणों से गुज़रता है — घोषणा के दिन से लेकर परिणाम घोषित होने तक।",
+    "hinglish": "Har election ek hi 5 phases se guzarta hai — announcement ke din se results tak."
+  },
+  "phases": [
+    {
+      "id": "notification",
+      "icon": "📢",
+      "title": { "en": "Notification", "hi": "अधिसूचना", "hinglish": "Notification" },
+      "duration": { "en": "Day 0", "hi": "दिन 0", "hinglish": "Day 0" },
+      "description": {
+        "en": "The President (for Lok Sabha) or Governor (for Vidhan Sabha) issues a formal notification calling the election. The Model Code of Conduct begins immediately.",
+        "hi": "राष्ट्रपति (लोकसभा के लिए) या राज्यपाल (विधानसभा के लिए) चुनाव बुलाने की औपचारिक अधिसूचना जारी करते हैं। आदर्श आचार संहिता तुरंत लागू हो जाती है।",
+        "hinglish": "President (Lok Sabha ke liye) ya Governor (Vidhan Sabha ke liye) election bulane ki formal notification jaari karte hain. Model Code of Conduct turant lagu ho jata hai."
+      }
+    },
+    {
+      "id": "nomination",
+      "icon": "📝",
+      "title": { "en": "Nomination", "hi": "नामांकन", "hinglish": "Nomination" },
+      "duration": { "en": "≈ 7 days", "hi": "≈ 7 दिन", "hinglish": "≈ 7 din" },
+      "description": {
+        "en": "Candidates file papers with the Returning Officer. Papers are scrutinised for eligibility; candidates have a window to withdraw. The final list of contesting candidates is published.",
+        "hi": "उम्मीदवार रिटर्निंग ऑफिसर के पास कागज़ात दाखिल करते हैं। पात्रता के लिए कागज़ात की जाँच होती है; नाम वापस लेने की अवधि होती है। अंतिम उम्मीदवार सूची प्रकाशित होती है।",
+        "hinglish": "Candidates Returning Officer ke paas papers file karte hain. Eligibility ke liye papers check hote hain; withdraw karne ka window milta hai. Final candidate list publish hoti hai."
+      }
+    },
+    {
+      "id": "campaign",
+      "icon": "🎙️",
+      "title": { "en": "Campaign", "hi": "प्रचार", "hinglish": "Campaign" },
+      "duration": { "en": "≈ 14 days, ends 48h before poll", "hi": "≈ 14 दिन, मतदान से 48 घंटे पहले समाप्त", "hinglish": "≈ 14 din, polling se 48h pehle khatam" },
+      "description": {
+        "en": "Candidates and parties campaign — rallies, door-to-door, social media. The Election Commission enforces the Model Code of Conduct: no caste/communal appeals, no government machinery for campaigns. Campaigning stops 48 hours before polling closes.",
+        "hi": "उम्मीदवार और दल प्रचार करते हैं — रैलियाँ, घर-घर, सोशल मीडिया। निर्वाचन आयोग आदर्श आचार संहिता लागू करता है: कोई जातीय/सांप्रदायिक अपील नहीं, प्रचार के लिए सरकारी मशीनरी नहीं। मतदान बंद होने से 48 घंटे पहले प्रचार बंद।",
+        "hinglish": "Candidates aur parties campaign karte hain — rallies, door-to-door, social media. ECI Model Code of Conduct enforce karta hai: caste/communal appeals nahi, government machinery campaigns ke liye nahi. Polling band hone se 48 ghante pehle campaign band."
+      }
+    },
+    {
+      "id": "polling",
+      "icon": "🗳️",
+      "title": { "en": "Polling", "hi": "मतदान", "hinglish": "Polling" },
+      "duration": { "en": "1 day per phase", "hi": "प्रति चरण 1 दिन", "hinglish": "Per phase 1 din" },
+      "description": {
+        "en": "Voters cast ballots on EVMs, confirmed by VVPAT slips. Big states vote in multiple phases over several weeks. After polling, EVMs are sealed and transported to strongrooms under heavy security.",
+        "hi": "मतदाता EVM पर मतदान करते हैं, VVPAT पर्ची से पुष्टि होती है। बड़े राज्य कई हफ्तों में कई चरणों में मतदान करते हैं। मतदान के बाद EVM सील की जाती हैं और भारी सुरक्षा में स्ट्रॉन्गरूम में पहुँचाई जाती हैं।",
+        "hinglish": "Voters EVM pe ballots cast karte hain, VVPAT slips se confirm hota hai. Bade states kuch hafton mein multiple phases mein vote karte hain. Polling ke baad EVMs seal hoti hain aur heavy security mein strongrooms mein jaati hain."
+      }
+    },
+    {
+      "id": "counting",
+      "icon": "📊",
+      "title": { "en": "Counting", "hi": "मतगणना", "hinglish": "Counting" },
+      "duration": { "en": "1 day", "hi": "1 दिन", "hinglish": "1 din" },
+      "description": {
+        "en": "On a single nationwide counting day, EVMs are opened constituency by constituency. VVPAT slips from randomly chosen booths in each Assembly segment are cross-verified. The Returning Officer declares the winner.",
+        "hi": "एक राष्ट्रीय गिनती दिवस पर, EVM निर्वाचन क्षेत्र दर निर्वाचन क्षेत्र खोली जाती हैं। हर विधानसभा क्षेत्र के यादृच्छिक रूप से चुने बूथों की VVPAT पर्चियाँ क्रॉस-सत्यापित होती हैं। रिटर्निंग ऑफिसर विजेता घोषित करते हैं।",
+        "hinglish": "Ek nationwide counting day pe, EVMs constituency by constituency khulti hain. Har Assembly segment ke randomly chosen booths ki VVPAT slips cross-verify hoti hain. Returning Officer winner announce karta hai."
+      }
+    }
+  ]
+}

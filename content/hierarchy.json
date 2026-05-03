@@ -1,0 +1,67 @@
+{
+  "version": "1.0.0",
+  "last_verified": "2026-05-03",
+  "intro": {
+    "en": "Three levels of government, three different elections. As one voter, you live in all of them at once.",
+    "hi": "सरकार के तीन स्तर, तीन अलग चुनाव। एक मतदाता के रूप में, आप एक साथ इन सभी में होते हैं।",
+    "hinglish": "Government ke 3 levels, 3 alag elections. Ek voter ke roop mein, aap ek saath teeno mein hote ho."
+  },
+  "levels": [
+    {
+      "id": "councillor",
+      "title": { "en": "Municipal Councillor / Corporator", "hi": "नगर पार्षद", "hinglish": "Municipal Councillor / Corporator" },
+      "represents": { "en": "Your ward (a few thousand voters)", "hi": "आपका वार्ड (कुछ हज़ार मतदाता)", "hinglish": "Aapka ward (kuch hazar voters)" },
+      "term": { "en": "5 years", "hi": "5 वर्ष", "hinglish": "5 saal" },
+      "elected_by": { "en": "Voters of the ward, directly", "hi": "वार्ड के मतदाताओं द्वारा, सीधे", "hinglish": "Ward ke voters, directly" },
+      "duties": {
+        "en": "Local issues — roads, water, garbage, drainage, street lights, parks. The closest tier to your daily life.",
+        "hi": "स्थानीय मुद्दे — सड़क, पानी, कचरा, नाली, सड़क बत्ती, पार्क। दैनिक जीवन के सबसे करीब का स्तर।",
+        "hinglish": "Local issues — road, paani, garbage, drainage, street light, parks. Daily life ke sabse paas ka level."
+      },
+      "kb_ref": "028"
+    },
+    {
+      "id": "mla",
+      "title": { "en": "MLA (Member of Legislative Assembly)", "hi": "विधायक (MLA)", "hinglish": "MLA (Member of Legislative Assembly)" },
+      "represents": { "en": "Your Assembly constituency (≈ 2–3 lakh voters)", "hi": "आपका विधानसभा क्षेत्र (≈ 2-3 लाख मतदाता)", "hinglish": "Aapki Assembly constituency (≈ 2-3 lakh voters)" },
+      "term": { "en": "5 years", "hi": "5 वर्ष", "hinglish": "5 saal" },
+      "elected_by": { "en": "Voters of the Assembly constituency, directly (Vidhan Sabha election)", "hi": "विधानसभा क्षेत्र के मतदाताओं द्वारा, सीधे (विधानसभा चुनाव)", "hinglish": "Assembly constituency ke voters, directly (Vidhan Sabha election)" },
+      "duties": {
+        "en": "Make state laws — education, police, agriculture, public health. Choose the Chief Minister; debate and vote on bills in the State Assembly.",
+        "hi": "राज्य के कानून बनाते हैं — शिक्षा, पुलिस, कृषि, सार्वजनिक स्वास्थ्य। मुख्यमंत्री चुनते हैं; विधानसभा में विधेयकों पर बहस और मतदान।",
+        "hinglish": "State laws banate hain — education, police, agriculture, public health. Chief Minister chunte hain; State Assembly mein bills pe debate aur vote."
+      },
+      "kb_ref": "031"
+    },
+    {
+      "id": "mp_lok_sabha",
+      "title": { "en": "MP (Lok Sabha)", "hi": "सांसद (लोकसभा)", "hinglish": "MP (Lok Sabha)" },
+      "represents": { "en": "Your Lok Sabha constituency (≈ 15 lakh voters)", "hi": "आपका लोकसभा क्षेत्र (≈ 15 लाख मतदाता)", "hinglish": "Aapki Lok Sabha constituency (≈ 15 lakh voters)" },
+      "term": { "en": "5 years (House can be dissolved earlier)", "hi": "5 वर्ष (सभा समय से पहले भंग हो सकती है)", "hinglish": "5 saal (House pehle dissolve ho sakta hai)" },
+      "elected_by": { "en": "Voters of the Lok Sabha constituency, directly (general election)", "hi": "लोकसभा क्षेत्र के मतदाताओं द्वारा, सीधे (आम चुनाव)", "hinglish": "Lok Sabha constituency ke voters, directly (general election)" },
+      "duties": {
+        "en": "Make national laws — defence, foreign affairs, taxation, currency. Choose the Prime Minister; debate and vote on bills in Parliament.",
+        "hi": "राष्ट्रीय कानून बनाते हैं — रक्षा, विदेशी मामले, कर, मुद्रा। प्रधानमंत्री चुनते हैं; संसद में विधेयकों पर बहस और मतदान।",
+        "hinglish": "National laws banate hain — defence, foreign affairs, tax, currency. Prime Minister chunte hain; Parliament mein bills pe debate aur vote."
+      },
+      "kb_ref": "029"
+    },
+    {
+      "id": "mp_rajya_sabha",
+      "title": { "en": "MP (Rajya Sabha)", "hi": "सांसद (राज्यसभा)", "hinglish": "MP (Rajya Sabha)" },
+      "represents": { "en": "Your state (not a territorial constituency)", "hi": "आपका राज्य (क्षेत्रीय निर्वाचन क्षेत्र नहीं)", "hinglish": "Aapka state (territorial constituency nahi)" },
+      "term": { "en": "6 years; one-third retire every 2 years", "hi": "6 वर्ष; हर 2 साल में एक-तिहाई सेवानिवृत्त", "hinglish": "6 saal; har 2 saal mein ek-tihai retire" },
+      "elected_by": {
+        "en": "MLAs of the state — NOT directly by voters. 12 are nominated by the President for arts/science/literature/social service.",
+        "hi": "राज्य के विधायकों द्वारा — सीधे मतदाताओं से नहीं। 12 सदस्य कला/विज्ञान/साहित्य/समाजसेवा के लिए राष्ट्रपति नामित करते हैं।",
+        "hinglish": "State ke MLAs — voters directly nahi. 12 members President nominate karte hain (arts/science/literature/social service)."
+      },
+      "duties": {
+        "en": "Permanent house — never dissolves. Reviews and revises bills passed by Lok Sabha; represents state interests at the Centre.",
+        "hi": "स्थायी सदन — कभी भंग नहीं होता। लोकसभा से पास विधेयकों की समीक्षा और संशोधन; केंद्र में राज्य के हितों का प्रतिनिधित्व।",
+        "hinglish": "Permanent house — kabhi dissolve nahi hota. Lok Sabha se pass bills review aur revise karta hai; Centre mein state ke interests represent karta hai."
+      },
+      "kb_ref": "029"
+    }
+  ]
+}

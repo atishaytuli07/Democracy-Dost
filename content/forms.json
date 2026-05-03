@@ -1,0 +1,213 @@
+{
+  "version": "1.0.0",
+  "last_verified": "2026-05-03",
+  "note": "ECI consolidated Form 8A (transposition) into Form 8 in 2022. Form 8 now covers shifting within constituency, shifting outside constituency, correction of entries, EPIC replacement, and PwD marking under one form with sub-options.",
+  "tree": {
+    "id": "root",
+    "prompt": {
+      "en": "What do you need help with?",
+      "hi": "आपको किसमें मदद चाहिए?",
+      "hinglish": "Aapko kis mein madad chahiye?"
+    },
+    "options": [
+      {
+        "id": "new_voter",
+        "label": {
+          "en": "I'm a new voter — never registered before",
+          "hi": "मैं नया मतदाता हूँ — पहले कभी पंजीकरण नहीं किया",
+          "hinglish": "Main naya voter hoon — pehle kabhi register nahi kiya"
+        },
+        "result": "form_6"
+      },
+      {
+        "id": "nri",
+        "label": {
+          "en": "I'm an Indian citizen living abroad (NRI)",
+          "hi": "मैं विदेश में रहने वाला भारतीय नागरिक हूँ (NRI)",
+          "hinglish": "Main videsh mein rehne wala Indian citizen hoon (NRI)"
+        },
+        "result": "form_6a"
+      },
+      {
+        "id": "moved",
+        "label": {
+          "en": "I moved house",
+          "hi": "मैंने घर बदला है",
+          "hinglish": "Maine ghar shift kiya hai"
+        },
+        "next": {
+          "id": "moved_where",
+          "prompt": {
+            "en": "Where did you move?",
+            "hi": "आप कहाँ गए?",
+            "hinglish": "Aap kahan shift hue?"
+          },
+          "options": [
+            {
+              "id": "same_ac",
+              "label": {
+                "en": "Same Assembly constituency",
+                "hi": "उसी विधानसभा क्षेत्र में",
+                "hinglish": "Same Assembly constituency mein"
+              },
+              "result": "form_8_shift_within"
+            },
+            {
+              "id": "different_ac",
+              "label": {
+                "en": "Different city or state",
+                "hi": "दूसरा शहर या राज्य",
+                "hinglish": "Doosra city ya state"
+              },
+              "result": "form_8_shift_outside"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wrong_details",
+        "label": {
+          "en": "My details (name / DOB / photo) are wrong",
+          "hi": "मेरे विवरण (नाम / जन्मतिथि / फोटो) गलत हैं",
+          "hinglish": "Mere details (naam / DOB / photo) galat hain"
+        },
+        "result": "form_8_correction"
+      },
+      {
+        "id": "lost_epic",
+        "label": {
+          "en": "I lost or damaged my EPIC card",
+          "hi": "मेरा EPIC कार्ड खो गया या क्षतिग्रस्त है",
+          "hinglish": "Mera EPIC card kho gaya ya damage ho gaya"
+        },
+        "result": "form_8_replacement"
+      },
+      {
+        "id": "delete",
+        "label": {
+          "en": "I need to delete an entry (e.g., deceased relative, duplicate)",
+          "hi": "मुझे एक प्रविष्टि हटानी है (जैसे मृत रिश्तेदार, डुप्लिकेट)",
+          "hinglish": "Mujhe ek entry delete karni hai (jaise deceased relative, duplicate)"
+        },
+        "result": "form_7"
+      },
+      {
+        "id": "service",
+        "label": {
+          "en": "I'm in armed forces / govt posted abroad",
+          "hi": "मैं सशस्त्र बलों में हूँ / विदेश में तैनात सरकारी कर्मचारी",
+          "hinglish": "Main armed forces mein hoon / videsh mein posted government employee"
+        },
+        "result": "form_2_3"
+      }
+    ]
+  },
+  "results": {
+    "form_6": {
+      "form_id": "Form 6",
+      "kb_ref": "003",
+      "title": {
+        "en": "File Form 6 — New Voter Registration",
+        "hi": "फॉर्म 6 भरें — नया मतदाता पंजीकरण",
+        "hinglish": "Form 6 bharo — naya voter registration"
+      },
+      "where": "https://voters.eci.gov.in/",
+      "documents": ["Passport-size photo", "Age proof (birth cert / Class 10 / Aadhaar / passport)", "Address proof (Aadhaar / electricity bill / passport)"],
+      "fee": "Free"
+    },
+    "form_6a": {
+      "form_id": "Form 6A",
+      "kb_ref": "005",
+      "title": {
+        "en": "File Form 6A — NRI / Overseas Voter",
+        "hi": "फॉर्म 6A भरें — NRI / विदेशी मतदाता",
+        "hinglish": "Form 6A bharo — NRI / Overseas voter"
+      },
+      "where": "https://voters.eci.gov.in/",
+      "documents": ["Indian passport (mandatory)", "Address page of passport for enrolment"],
+      "fee": "Free"
+    },
+    "form_8_shift_within": {
+      "form_id": "Form 8 (Shifting within AC)",
+      "kb_ref": "013",
+      "title": {
+        "en": "File Form 8 — Shifting within Assembly Constituency",
+        "hi": "फॉर्म 8 भरें — विधानसभा क्षेत्र के भीतर स्थानांतरण",
+        "hinglish": "Form 8 bharo — Shifting within Assembly Constituency"
+      },
+      "where": "https://voters.eci.gov.in/",
+      "documents": ["New address proof"],
+      "fee": "Free"
+    },
+    "form_8_shift_outside": {
+      "form_id": "Form 8 (Shifting outside AC)",
+      "kb_ref": "014",
+      "title": {
+        "en": "File Form 8 — Shifting outside Assembly Constituency",
+        "hi": "फॉर्म 8 भरें — विधानसभा क्षेत्र के बाहर स्थानांतरण",
+        "hinglish": "Form 8 bharo — Shifting outside Assembly Constituency"
+      },
+      "where": "https://voters.eci.gov.in/",
+      "documents": ["New address proof", "Old EPIC number for de-duplication"],
+      "fee": "Free",
+      "note": {
+        "en": "Old entry is auto-deleted after the new one is approved.",
+        "hi": "नई प्रविष्टि स्वीकृत होने पर पुरानी प्रविष्टि स्वतः हट जाती है।",
+        "hinglish": "Naya entry approve hone ke baad purana entry automatically delete ho jata hai."
+      }
+    },
+    "form_8_correction": {
+      "form_id": "Form 8 (Correction)",
+      "kb_ref": "015",
+      "title": {
+        "en": "File Form 8 — Correction of Entries",
+        "hi": "फॉर्म 8 भरें — प्रविष्टियों में सुधार",
+        "hinglish": "Form 8 bharo — Correction of Entries"
+      },
+      "where": "https://voters.eci.gov.in/",
+      "documents": ["Document showing correct value (Aadhaar / passport / birth certificate)"],
+      "fee": "Free"
+    },
+    "form_8_replacement": {
+      "form_id": "Form 8 (Replacement) / EPIC-002",
+      "kb_ref": "010",
+      "title": {
+        "en": "Apply for EPIC Replacement",
+        "hi": "EPIC प्रतिस्थापन के लिए आवेदन करें",
+        "hinglish": "EPIC replacement ke liye apply karo"
+      },
+      "where": "https://voters.eci.gov.in/",
+      "documents": ["FIR copy if lost", "Damaged card if applying for wear-and-tear replacement"],
+      "fee": "₹25 (approx)",
+      "note": {
+        "en": "Or download e-EPIC for free instead — it's legally valid.",
+        "hi": "या इसके बजाय मुफ़्त में e-EPIC डाउनलोड करें — यह कानूनी रूप से मान्य है।",
+        "hinglish": "Ya iske badle e-EPIC free mein download kar lo — woh legally valid hai."
+      }
+    },
+    "form_7": {
+      "form_id": "Form 7",
+      "kb_ref": "016",
+      "title": {
+        "en": "File Form 7 — Objection / Deletion of Entry",
+        "hi": "फॉर्म 7 भरें — आपत्ति / प्रविष्टि हटाना",
+        "hinglish": "Form 7 bharo — Objection / Deletion of entry"
+      },
+      "where": "https://voters.eci.gov.in/",
+      "documents": ["Death certificate (if deceased)", "Proof of permanent shifting (if duplicate)"],
+      "fee": "Free"
+    },
+    "form_2_3": {
+      "form_id": "Form 2 / 2A / 3",
+      "kb_ref": "006",
+      "title": {
+        "en": "Service Voter Registration",
+        "hi": "सेवा मतदाता पंजीकरण",
+        "hinglish": "Service Voter Registration"
+      },
+      "where": "Through your unit / Record Office (ETPBS for voting)",
+      "documents": ["Service ID", "Posting orders", "Spouse's documents (Form 3 if applicable)"],
+      "fee": "Free"
+    }
+  }
+}

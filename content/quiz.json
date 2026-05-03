@@ -1,0 +1,183 @@
+{
+  "version": "1.0.0",
+  "last_verified": "2026-05-03",
+  "intro": {
+    "en": "5 quick questions to find out exactly what you need to do before your next election.",
+    "hi": "अगले चुनाव से पहले आपको क्या करना है, यह जानने के लिए 5 त्वरित प्रश्न।",
+    "hinglish": "Apne next election se pehle kya karna hai — ye 5 quick questions se pata chal jayega."
+  },
+  "questions": [
+    {
+      "id": "q1_age",
+      "kb_ref": "001",
+      "prompt": {
+        "en": "Will you be 18 or older on 1 January of the next qualifying year?",
+        "hi": "क्या आप अगले अर्हता वर्ष की 1 जनवरी को 18 वर्ष या उससे अधिक के होंगे?",
+        "hinglish": "Kya aap next qualifying year ki 1 January ko 18 ya usse zyada ke ho jaoge?"
+      },
+      "options": [
+        { "id": "yes", "label": { "en": "Yes", "hi": "हाँ", "hinglish": "Haan" } },
+        { "id": "no", "label": { "en": "No, not yet", "hi": "नहीं, अभी नहीं", "hinglish": "Nahi, abhi nahi" } },
+        { "id": "unsure", "label": { "en": "Not sure", "hi": "पता नहीं", "hinglish": "Pata nahi" } }
+      ]
+    },
+    {
+      "id": "q2_epic",
+      "kb_ref": "008",
+      "prompt": {
+        "en": "Do you already have an EPIC (Voter ID) card?",
+        "hi": "क्या आपके पास पहले से EPIC (वोटर आईडी) कार्ड है?",
+        "hinglish": "Kya aapke paas already EPIC (Voter ID) card hai?"
+      },
+      "options": [
+        { "id": "yes", "label": { "en": "Yes", "hi": "हाँ", "hinglish": "Haan" } },
+        { "id": "applied", "label": { "en": "Applied, waiting", "hi": "आवेदन किया है, इंतज़ार में", "hinglish": "Apply kar diya, wait kar raha hoon" } },
+        { "id": "no", "label": { "en": "No / lost it", "hi": "नहीं / खो गया है", "hinglish": "Nahi / kho gaya hai" } }
+      ]
+    },
+    {
+      "id": "q3_moved",
+      "kb_ref": "014",
+      "prompt": {
+        "en": "Have you moved house in the last 12 months?",
+        "hi": "क्या आपने पिछले 12 महीनों में घर बदला है?",
+        "hinglish": "Pichle 12 mahine mein ghar shift kiya hai?"
+      },
+      "options": [
+        { "id": "no", "label": { "en": "No, same address", "hi": "नहीं, वही पता", "hinglish": "Nahi, same address" } },
+        { "id": "same_constituency", "label": { "en": "Yes, but same area/constituency", "hi": "हाँ, लेकिन वही क्षेत्र/निर्वाचन क्षेत्र", "hinglish": "Haan, par same area/constituency" } },
+        { "id": "different_constituency", "label": { "en": "Yes, different city or state", "hi": "हाँ, दूसरा शहर या राज्य", "hinglish": "Haan, doosra city ya state" } }
+      ]
+    },
+    {
+      "id": "q4_booth",
+      "kb_ref": "018",
+      "prompt": {
+        "en": "Do you know which polling booth to go to?",
+        "hi": "क्या आप जानते हैं किस मतदान केंद्र पर जाना है?",
+        "hinglish": "Kya aap jaante ho kis polling booth pe jaana hai?"
+      },
+      "options": [
+        { "id": "yes", "label": { "en": "Yes, I checked recently", "hi": "हाँ, मैंने हाल ही में जाँच की", "hinglish": "Haan, recently check kiya tha" } },
+        { "id": "no", "label": { "en": "No, never checked", "hi": "नहीं, कभी नहीं देखा", "hinglish": "Nahi, kabhi check nahi kiya" } }
+      ]
+    },
+    {
+      "id": "q5_representative",
+      "kb_ref": "028",
+      "prompt": {
+        "en": "Do you know your current MP and MLA?",
+        "hi": "क्या आप अपने वर्तमान सांसद और विधायक को जानते हैं?",
+        "hinglish": "Kya aap apne current MP aur MLA ko jaante ho?"
+      },
+      "options": [
+        { "id": "both", "label": { "en": "Yes, both", "hi": "हाँ, दोनों", "hinglish": "Haan, dono" } },
+        { "id": "one", "label": { "en": "Just one of them", "hi": "केवल एक", "hinglish": "Sirf ek" } },
+        { "id": "neither", "label": { "en": "Neither", "hi": "कोई नहीं", "hinglish": "Koi nahi" } }
+      ]
+    }
+  ],
+  "checklist_rules": [
+    {
+      "if": { "q1_age": "no" },
+      "kb_ref": "004",
+      "action": {
+        "en": "Bookmark this app — you can pre-register up to 1 year before turning 18 using Form 6.",
+        "hi": "इस ऐप को बुकमार्क करें — आप 18 वर्ष होने से 1 साल पहले फॉर्म 6 से पूर्व-पंजीकरण कर सकते हैं।",
+        "hinglish": "Is app ko bookmark kar lo — 18 hone se 1 saal pehle Form 6 se pre-register kar sakte ho."
+      }
+    },
+    {
+      "if": { "q1_age": "unsure" },
+      "kb_ref": "004",
+      "action": {
+        "en": "Check your DOB against 1 January next year. If you turn 18 by then, register now using Form 6.",
+        "hi": "अगले साल 1 जनवरी से अपनी जन्मतिथि की तुलना करें। यदि आप तब तक 18 के हो जाते हैं, तो अभी फॉर्म 6 से पंजीकरण करें।",
+        "hinglish": "Apni DOB ko next year 1 January se compare karo. Agar tab tak 18 ho rahe ho, toh abhi Form 6 se register kar lo."
+      }
+    },
+    {
+      "if": { "q1_age": "yes", "q2_epic": "no" },
+      "kb_ref": "003",
+      "priority": 1,
+      "action": {
+        "en": "🚨 First step: file Form 6 on voters.eci.gov.in to get on the electoral roll.",
+        "hi": "🚨 पहला कदम: मतदाता सूची में आने के लिए voters.eci.gov.in पर फॉर्म 6 भरें।",
+        "hinglish": "🚨 Pehla kaam: voters.eci.gov.in pe Form 6 bhar do — voter list mein aane ke liye."
+      }
+    },
+    {
+      "if": { "q2_epic": "no" },
+      "kb_ref": "010",
+      "priority": 2,
+      "action": {
+        "en": "Lost your EPIC? Download e-EPIC for free, or apply for a duplicate using Form EPIC-002.",
+        "hi": "EPIC खो गया? e-EPIC मुफ़्त डाउनलोड करें, या EPIC-002 फॉर्म से डुप्लीकेट के लिए आवेदन करें।",
+        "hinglish": "EPIC kho gaya? e-EPIC free download karo, ya EPIC-002 form se duplicate apply karo."
+      }
+    },
+    {
+      "if": { "q2_epic": "applied" },
+      "kb_ref": "009",
+      "action": {
+        "en": "While you wait, download the digital e-EPIC — it works at the polling booth.",
+        "hi": "इंतज़ार करते हुए, डिजिटल e-EPIC डाउनलोड कर लें — यह मतदान केंद्र पर काम करता है।",
+        "hinglish": "Wait karte time digital e-EPIC download kar lo — polling booth pe kaam karta hai."
+      }
+    },
+    {
+      "if": { "q3_moved": "same_constituency" },
+      "kb_ref": "013",
+      "priority": 2,
+      "action": {
+        "en": "File Form 8 to update your address. Choose 'Shifting within Assembly Constituency'.",
+        "hi": "अपना पता अपडेट करने के लिए फॉर्म 8 भरें। 'विधानसभा क्षेत्र के भीतर स्थानांतरण' चुनें।",
+        "hinglish": "Address update karne ke liye Form 8 bharo. 'Shifting within Assembly Constituency' choose karo."
+      }
+    },
+    {
+      "if": { "q3_moved": "different_constituency" },
+      "kb_ref": "014",
+      "priority": 1,
+      "action": {
+        "en": "🚨 You moved cities/states — file Form 8 with 'Shifting outside Assembly Constituency' to transfer your registration. Voting in two places is illegal.",
+        "hi": "🚨 आपने शहर/राज्य बदला है — पंजीकरण स्थानांतरित करने के लिए 'विधानसभा क्षेत्र के बाहर स्थानांतरण' विकल्प के साथ फॉर्म 8 भरें। दो जगह मतदान करना गैरकानूनी है।",
+        "hinglish": "🚨 Aapne city/state change ki hai — registration transfer karne ke liye 'Shifting outside Assembly Constituency' option ke saath Form 8 bharo. Do jagah vote dena illegal hai."
+      }
+    },
+    {
+      "if": { "q4_booth": "no" },
+      "kb_ref": "018",
+      "action": {
+        "en": "Find your booth: search electoralsearch.eci.gov.in by EPIC number, or SMS 'ECI <EPIC-NO>' to 1950.",
+        "hi": "अपना बूथ खोजें: electoralsearch.eci.gov.in पर EPIC नंबर से खोजें, या 1950 पर 'ECI <EPIC-नं>' SMS भेजें।",
+        "hinglish": "Apna booth dhundo: electoralsearch.eci.gov.in pe EPIC number se search karo, ya 1950 pe 'ECI <EPIC-NO>' SMS bhejo."
+      }
+    },
+    {
+      "if": { "q5_representative": "neither" },
+      "kb_ref": "031",
+      "action": {
+        "en": "Look up your MP and MLA on eci.gov.in or your state's CEO website. Knowing them is the first step to holding them accountable.",
+        "hi": "eci.gov.in या अपने राज्य की CEO वेबसाइट पर अपने सांसद और विधायक को देखें। उन्हें जानना उन्हें जवाबदेह ठहराने का पहला कदम है।",
+        "hinglish": "Apne MP aur MLA ko eci.gov.in ya state ki CEO website pe dekho. Unhe jaanna unhe accountable rakhne ka pehla kadam hai."
+      }
+    },
+    {
+      "if": { "q5_representative": "one" },
+      "kb_ref": "031",
+      "action": {
+        "en": "You know one — find the other. Both shape the laws that affect you.",
+        "hi": "आप एक को जानते हैं — दूसरे को भी ढूंढें। दोनों आपको प्रभावित करने वाले कानून बनाते हैं।",
+        "hinglish": "Ek ko jaante ho — doosre ko bhi dhundo. Dono mil ke woh laws banate hain jo aapko affect karte hain."
+      }
+    }
+  ],
+  "ready_state": {
+    "if_all_clear": {
+      "en": "✅ You're voter-ready. Show up on polling day with your EPIC and vote.",
+      "hi": "✅ आप मतदान के लिए तैयार हैं। मतदान दिवस पर अपना EPIC लेकर जाएँ और वोट दें।",
+      "hinglish": "✅ Aap voter-ready ho. Polling day pe EPIC le ke jao aur vote karo."
+    }
+  }
+}
