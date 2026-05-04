@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, type FormEvent } from 'react';
+import { Bot } from 'lucide-react';
 import { useLanguage } from './language-provider';
 import type { Lang } from '@/lib/i18n';
 
@@ -86,12 +87,12 @@ export function Chat() {
     <section className="card chat" aria-label="Democracy Dost chat">
       <div className="chat__header">
         <h2>
-          <span aria-hidden="true">🤖</span> Ask Democracy Dost
+          <Bot size={20} aria-hidden="true" /> Ask Democracy Dost
         </h2>
       </div>
       <div className="chat__body" role="log" aria-live="polite">
         <div className="chat-bubble">
-          <div className="chat-bubble__avatar" aria-hidden="true">🤖</div>
+          <div className="chat-bubble__avatar" aria-hidden="true"><Bot size={22} /></div>
           <div className="chat-bubble__msg">
             <p>{GREETING[lang]}</p>
             {messages.length === 0 && (
@@ -121,7 +122,7 @@ export function Chat() {
             </div>
           ) : (
             <div key={i} className="chat-bubble">
-              <div className="chat-bubble__avatar" aria-hidden="true">🤖</div>
+              <div className="chat-bubble__avatar" aria-hidden="true"><Bot size={22} /></div>
               <div className="chat-bubble__msg">
                 <p>{m.text}</p>
                 {m.citations && m.citations.length > 0 && (
@@ -140,7 +141,7 @@ export function Chat() {
 
         {loading && (
           <div className="chat-bubble" aria-label="Assistant is typing">
-            <div className="chat-bubble__avatar" aria-hidden="true">🤖</div>
+            <div className="chat-bubble__avatar" aria-hidden="true"><Bot size={22} /></div>
             <div className="chat-bubble__msg">
               <p className="chat-typing"><span></span><span></span><span></span></p>
             </div>

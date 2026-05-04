@@ -1,6 +1,7 @@
 'use client';
 
 import timelineData from '../../content/timeline.json';
+import { ContentIcon } from '@/lib/icons';
 import { useLanguage } from './language-provider';
 import type { Lang } from '@/lib/i18n';
 
@@ -20,7 +21,9 @@ export function Timeline() {
       <ol className="timeline__strip" aria-label="Election phases in order">
         {timelineData.phases.map((phase, i) => (
           <li key={phase.id} className="timeline__phase">
-            <div className="timeline__icon" aria-hidden="true">{phase.icon}</div>
+            <div className="timeline__icon" aria-hidden="true">
+              <ContentIcon name={phase.icon} size={28} />
+            </div>
             <div className="timeline__phase-num" aria-hidden="true">{i + 1}</div>
             <h3 className="timeline__phase-title">{phase.title[lang]}</h3>
             <p className="timeline__phase-duration">{phase.duration[lang]}</p>

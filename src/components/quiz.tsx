@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { AlertTriangle, CheckCircle2 } from 'lucide-react';
 import quizData from '../../content/quiz.json';
 import { useLanguage } from './language-provider';
 import type { Lang } from '@/lib/i18n';
@@ -60,16 +61,26 @@ export function Quiz() {
         <p className="quiz__intro">{quizData.intro[lang]}</p>
         {checklist.length === 0 ? (
           <div className="quiz-ready" role="status">
-            <p>{quizData.ready_state.if_all_clear[lang]}</p>
+            <p>
+              <CheckCircle2 size={18} aria-hidden="true" />
+              {' '}{quizData.ready_state.if_all_clear[lang]}
+            </p>
           </div>
         ) : (
           <ol className="quiz-checklist">
-            {checklist.map((rule, i) => (
-              <li key={i} className="quiz-checklist__item">
-                <p>{rule.action[lang]}</p>
-                <small className="citation-chip">Source: ECI #{rule.kb_ref}</small>
-              </li>
-            ))}
+            {checklist.map((rule, i) => {
+              const urgent = 'priority' in rule && rule.priority === 1;
+              return (
+                <li key={i} className="quiz-checklist__item">
+                  <p>
+                    {urgent && <AlertTriangle size={16} aria-hidden="true" />}
+                    {urgent && ' '}
+                    {rule.action[lang]}
+                  </p>
+                  <small className="citation-chip">Source: ECI #{rule.kb_ref}</small>
+                </li>
+              );
+            })}
           </ol>
         )}
         <button type="button" className="btn-secondary" onClick={restart}>

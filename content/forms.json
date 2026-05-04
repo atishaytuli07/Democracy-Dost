@@ -13,9 +13,9 @@
       {
         "id": "new_voter",
         "label": {
-          "en": "I'm a new voter — never registered before",
-          "hi": "मैं नया मतदाता हूँ — पहले कभी पंजीकरण नहीं किया",
-          "hinglish": "Main naya voter hoon — pehle kabhi register nahi kiya"
+          "en": "I'm a new voter  never registered before",
+          "hi": "मैं नया मतदाता हूँ  पहले कभी पंजीकरण नहीं किया",
+          "hinglish": "Main naya voter hoon  pehle kabhi register nahi kiya"
         },
         "result": "form_6"
       },
@@ -107,9 +107,9 @@
       "form_id": "Form 6",
       "kb_ref": "003",
       "title": {
-        "en": "File Form 6 — New Voter Registration",
-        "hi": "फॉर्म 6 भरें — नया मतदाता पंजीकरण",
-        "hinglish": "Form 6 bharo — naya voter registration"
+        "en": "File Form 6  New Voter Registration",
+        "hi": "फॉर्म 6 भरें  नया मतदाता पंजीकरण",
+        "hinglish": "Form 6 bharo  naya voter registration"
       },
       "where": "https://voters.eci.gov.in/",
       "documents": ["Passport-size photo", "Age proof (birth cert / Class 10 / Aadhaar / passport)", "Address proof (Aadhaar / electricity bill / passport)"],
@@ -119,9 +119,9 @@
       "form_id": "Form 6A",
       "kb_ref": "005",
       "title": {
-        "en": "File Form 6A — NRI / Overseas Voter",
-        "hi": "फॉर्म 6A भरें — NRI / विदेशी मतदाता",
-        "hinglish": "Form 6A bharo — NRI / Overseas voter"
+        "en": "File Form 6A  NRI / Overseas Voter",
+        "hi": "फॉर्म 6A भरें  NRI / विदेशी मतदाता",
+        "hinglish": "Form 6A bharo  NRI / Overseas voter"
       },
       "where": "https://voters.eci.gov.in/",
       "documents": ["Indian passport (mandatory)", "Address page of passport for enrolment"],
@@ -131,9 +131,9 @@
       "form_id": "Form 8 (Shifting within AC)",
       "kb_ref": "013",
       "title": {
-        "en": "File Form 8 — Shifting within Assembly Constituency",
-        "hi": "फॉर्म 8 भरें — विधानसभा क्षेत्र के भीतर स्थानांतरण",
-        "hinglish": "Form 8 bharo — Shifting within Assembly Constituency"
+        "en": "File Form 8  Shifting within Assembly Constituency",
+        "hi": "फॉर्म 8 भरें  विधानसभा क्षेत्र के भीतर स्थानांतरण",
+        "hinglish": "Form 8 bharo  Shifting within Assembly Constituency"
       },
       "where": "https://voters.eci.gov.in/",
       "documents": ["New address proof"],
@@ -143,9 +143,9 @@
       "form_id": "Form 8 (Shifting outside AC)",
       "kb_ref": "014",
       "title": {
-        "en": "File Form 8 — Shifting outside Assembly Constituency",
-        "hi": "फॉर्म 8 भरें — विधानसभा क्षेत्र के बाहर स्थानांतरण",
-        "hinglish": "Form 8 bharo — Shifting outside Assembly Constituency"
+        "en": "File Form 8  Shifting outside Assembly Constituency",
+        "hi": "फॉर्म 8 भरें  विधानसभा क्षेत्र के बाहर स्थानांतरण",
+        "hinglish": "Form 8 bharo  Shifting outside Assembly Constituency"
       },
       "where": "https://voters.eci.gov.in/",
       "documents": ["New address proof", "Old EPIC number for de-duplication"],
@@ -160,9 +160,9 @@
       "form_id": "Form 8 (Correction)",
       "kb_ref": "015",
       "title": {
-        "en": "File Form 8 — Correction of Entries",
-        "hi": "फॉर्म 8 भरें — प्रविष्टियों में सुधार",
-        "hinglish": "Form 8 bharo — Correction of Entries"
+        "en": "File Form 8  Correction of Entries",
+        "hi": "फॉर्म 8 भरें  प्रविष्टियों में सुधार",
+        "hinglish": "Form 8 bharo  Correction of Entries"
       },
       "where": "https://voters.eci.gov.in/",
       "documents": ["Document showing correct value (Aadhaar / passport / birth certificate)"],
@@ -180,18 +180,18 @@
       "documents": ["FIR copy if lost", "Damaged card if applying for wear-and-tear replacement"],
       "fee": "₹25 (approx)",
       "note": {
-        "en": "Or download e-EPIC for free instead — it's legally valid.",
-        "hi": "या इसके बजाय मुफ़्त में e-EPIC डाउनलोड करें — यह कानूनी रूप से मान्य है।",
-        "hinglish": "Ya iske badle e-EPIC free mein download kar lo — woh legally valid hai."
+        "en": "Or download e-EPIC for free instead  it's legally valid.",
+        "hi": "या इसके बजाय मुफ़्त में e-EPIC डाउनलोड करें  यह कानूनी रूप से मान्य है।",
+        "hinglish": "Ya iske badle e-EPIC free mein download kar lo  woh legally valid hai."
       }
     },
     "form_7": {
       "form_id": "Form 7",
       "kb_ref": "016",
       "title": {
-        "en": "File Form 7 — Objection / Deletion of Entry",
-        "hi": "फॉर्म 7 भरें — आपत्ति / प्रविष्टि हटाना",
-        "hinglish": "Form 7 bharo — Objection / Deletion of entry"
+        "en": "File Form 7  Objection / Deletion of Entry",
+        "hi": "फॉर्म 7 भरें  आपत्ति / प्रविष्टि हटाना",
+        "hinglish": "Form 7 bharo  Objection / Deletion of entry"
       },
       "where": "https://voters.eci.gov.in/",
       "documents": ["Death certificate (if deceased)", "Proof of permanent shifting (if duplicate)"],

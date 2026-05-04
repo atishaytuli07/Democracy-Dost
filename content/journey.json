@@ -10,7 +10,7 @@
     {
       "id": "arrive",
       "step_num": 1,
-      "icon": "📍",
+      "icon": "MapPin",
       "title": { "en": "Arrive at your polling booth", "hi": "अपने मतदान केंद्र पहुँचें", "hinglish": "Apne polling booth pahuncho" },
       "description": {
         "en": "Carry your EPIC (or e-EPIC on your phone) and your voter slip if you got one. Polling hours are usually 7 AM–6 PM. Anyone in the queue at the closing time gets to vote.",
@@ -18,16 +18,16 @@
         "hinglish": "Apna EPIC (ya phone pe e-EPIC) aur voter slip saath le jao. Voting hours usually 7 AM–6 PM. Closing time pe queue mein jo bhi hai, sab vote dete hain."
       },
       "tip": {
-        "en": "Phones are not allowed inside the booth in most states — leave it at home or in your vehicle.",
-        "hi": "अधिकांश राज्यों में मतदान केंद्र के अंदर फ़ोन की अनुमति नहीं है — घर या गाड़ी में रखें।",
-        "hinglish": "Booth ke andar phone allowed nahi hota zyada states mein — ghar ya gaadi mein chod do."
+        "en": "Phones are not allowed inside the booth in most states  leave it at home or in your vehicle.",
+        "hi": "अधिकांश राज्यों में मतदान केंद्र के अंदर फ़ोन की अनुमति नहीं है  घर या गाड़ी में रखें।",
+        "hinglish": "Booth ke andar phone allowed nahi hota zyada states mein  ghar ya gaadi mein chod do."
       },
       "kb_refs": ["018", "019", "021"]
     },
     {
       "id": "verify",
       "step_num": 2,
-      "icon": "🪪",
+      "icon": "IdCard",
       "title": { "en": "Verify your identity", "hi": "अपनी पहचान सत्यापित करें", "hinglish": "Apni identity verify karo" },
       "description": {
         "en": "The First Polling Officer checks your name on the electoral roll. Show your EPIC or any one of 12 alternative IDs (Aadhaar, passport, driving licence, PAN, etc.). The officer marks you on the list.",
@@ -36,42 +36,42 @@
       },
       "tip": {
         "en": "If your EPIC is lost, alternative IDs are fully accepted as long as your name is on the roll.",
-        "hi": "यदि EPIC खो गया है, तो वैकल्पिक पहचान पत्र पूरी तरह स्वीकार्य हैं — बशर्ते आपका नाम सूची में हो।",
-        "hinglish": "EPIC kho gaya toh alternative IDs fully accepted hain — bas aapka naam list pe hona chahiye."
+        "hi": "यदि EPIC खो गया है, तो वैकल्पिक पहचान पत्र पूरी तरह स्वीकार्य हैं  बशर्ते आपका नाम सूची में हो।",
+        "hinglish": "EPIC kho gaya toh alternative IDs fully accepted hain  bas aapka naam list pe hona chahiye."
       },
       "kb_refs": ["020"]
     },
     {
       "id": "ink",
       "step_num": 3,
-      "icon": "🖌️",
+      "icon": "Brush",
       "title": { "en": "Indelible ink mark", "hi": "अमिट स्याही का निशान", "hinglish": "Indelible ink ka nishan" },
       "description": {
-        "en": "The Second Polling Officer applies a dark purple mark to your left index finger. The ink contains silver nitrate — it cannot be washed off and lasts 7–15 days. This stops anyone from voting twice.",
-        "hi": "दूसरा मतदान अधिकारी आपकी बाईं तर्जनी पर गहरे बैंगनी रंग का निशान लगाता है। स्याही में सिल्वर नाइट्रेट होता है — इसे धोया नहीं जा सकता, और 7–15 दिनों तक रहती है। यह दोहरे मतदान को रोकती है।",
-        "hinglish": "Doosra Polling Officer aapki left index finger pe dark purple nishan lagata hai. Ink mein silver nitrate hota hai — wash nahi ho sakti, 7–15 din rehti hai. Yeh double voting rokti hai."
+        "en": "The Second Polling Officer applies a dark purple mark to your left index finger. The ink contains silver nitrate  it cannot be washed off and lasts 7–15 days. This stops anyone from voting twice.",
+        "hi": "दूसरा मतदान अधिकारी आपकी बाईं तर्जनी पर गहरे बैंगनी रंग का निशान लगाता है। स्याही में सिल्वर नाइट्रेट होता है  इसे धोया नहीं जा सकता, और 7–15 दिनों तक रहती है। यह दोहरे मतदान को रोकती है।",
+        "hinglish": "Doosra Polling Officer aapki left index finger pe dark purple nishan lagata hai. Ink mein silver nitrate hota hai  wash nahi ho sakti, 7–15 din rehti hai. Yeh double voting rokti hai."
       },
       "tip": {
-        "en": "Used in every Indian general election since 1962. Made by Mysore Paints and Varnish Limited — the only authorised manufacturer.",
-        "hi": "1962 से हर भारतीय आम चुनाव में उपयोग। मैसूर पेंट्स एंड वार्निश लिमिटेड द्वारा निर्मित — एकमात्र अधिकृत निर्माता।",
-        "hinglish": "1962 se har Indian general election mein use hoti hai. Mysore Paints and Varnish Limited banati hai — ek hi authorised manufacturer."
+        "en": "Used in every Indian general election since 1962. Made by Mysore Paints and Varnish Limited  the only authorised manufacturer.",
+        "hi": "1962 से हर भारतीय आम चुनाव में उपयोग। मैसूर पेंट्स एंड वार्निश लिमिटेड द्वारा निर्मित  एकमात्र अधिकृत निर्माता।",
+        "hinglish": "1962 se har Indian general election mein use hoti hai. Mysore Paints and Varnish Limited banati hai  ek hi authorised manufacturer."
       },
       "kb_refs": ["022"]
     },
     {
       "id": "evm",
       "step_num": 4,
-      "icon": "🗳️",
+      "icon": "Vote",
       "title": { "en": "Cast your vote on the EVM", "hi": "EVM पर अपना वोट डालें", "hinglish": "EVM pe apna vote daalo" },
       "description": {
-        "en": "Step into the voting compartment. The Presiding Officer presses the 'Ballot' button to release one vote. Press the blue button next to your chosen candidate's name and symbol — or press NOTA (last button) if none of the above. A red light glows and a beep confirms your vote.",
-        "hi": "मतदान कक्ष में जाएँ। पीठासीन अधिकारी एक वोट जारी करने के लिए 'Ballot' बटन दबाते हैं। अपने चुने हुए उम्मीदवार के नाम और प्रतीक के बगल वाला नीला बटन दबाएँ — या उपरोक्त में से कोई नहीं तो NOTA (अंतिम बटन) दबाएँ। एक लाल बत्ती और बीप वोट की पुष्टि करते हैं।",
-        "hinglish": "Voting compartment mein jao. Presiding Officer 'Ballot' button daba ke ek vote release karta hai. Apne candidate ke naam aur symbol ke saath wala blue button dabao — ya NOTA (last button) agar koi pasand nahi. Red light aur beep vote confirm karte hain."
+        "en": "Step into the voting compartment. The Presiding Officer presses the 'Ballot' button to release one vote. Press the blue button next to your chosen candidate's name and symbol  or press NOTA (last button) if none of the above. A red light glows and a beep confirms your vote.",
+        "hi": "मतदान कक्ष में जाएँ। पीठासीन अधिकारी एक वोट जारी करने के लिए 'Ballot' बटन दबाते हैं। अपने चुने हुए उम्मीदवार के नाम और प्रतीक के बगल वाला नीला बटन दबाएँ  या उपरोक्त में से कोई नहीं तो NOTA (अंतिम बटन) दबाएँ। एक लाल बत्ती और बीप वोट की पुष्टि करते हैं।",
+        "hinglish": "Voting compartment mein jao. Presiding Officer 'Ballot' button daba ke ek vote release karta hai. Apne candidate ke naam aur symbol ke saath wala blue button dabao  ya NOTA (last button) agar koi pasand nahi. Red light aur beep vote confirm karte hain."
       },
       "tip": {
-        "en": "EVMs are stand-alone — never connected to internet, Wi-Fi, or any network. Each machine stores votes with a unique serial number.",
-        "hi": "EVM स्टैंड-अलोन हैं — कभी इंटरनेट, Wi-Fi, या किसी नेटवर्क से नहीं जुड़तीं। हर मशीन एक विशिष्ट सीरियल नंबर के साथ वोट संग्रहीत करती है।",
-        "hinglish": "EVMs stand-alone hoti hain — kabhi internet, Wi-Fi, ya kisi network se connect nahi. Har machine unique serial number ke saath votes store karti hai."
+        "en": "EVMs are stand-alone  never connected to internet, Wi-Fi, or any network. Each machine stores votes with a unique serial number.",
+        "hi": "EVM स्टैंड-अलोन हैं  कभी इंटरनेट, Wi-Fi, या किसी नेटवर्क से नहीं जुड़तीं। हर मशीन एक विशिष्ट सीरियल नंबर के साथ वोट संग्रहीत करती है।",
+        "hinglish": "EVMs stand-alone hoti hain  kabhi internet, Wi-Fi, ya kisi network se connect nahi. Har machine unique serial number ke saath votes store karti hai."
       },
       "interactive": true,
       "kb_refs": ["024", "025"]
@@ -79,12 +79,12 @@
     {
       "id": "vvpat",
       "step_num": 5,
-      "icon": "🧾",
+      "icon": "ReceiptText",
       "title": { "en": "Confirm with the VVPAT slip", "hi": "VVPAT पर्ची से पुष्टि करें", "hinglish": "VVPAT slip se confirm karo" },
       "description": {
-        "en": "A small printer next to the EVM prints a paper slip with your candidate's serial number, name, and symbol. The slip is visible for 7 seconds through a glass window — verify your vote was recorded correctly. The slip then drops into a sealed box for cross-verification.",
-        "hi": "EVM के बगल वाला एक छोटा प्रिंटर आपके उम्मीदवार के क्रमांक, नाम और प्रतीक के साथ एक पेपर पर्ची प्रिंट करता है। पर्ची 7 सेकंड के लिए काँच की खिड़की से दिखती है — पुष्टि करें कि आपका वोट सही दर्ज हुआ है। फिर पर्ची क्रॉस-सत्यापन के लिए सीलबंद डिब्बे में गिर जाती है।",
-        "hinglish": "EVM ke saath wala chota printer aapke candidate ka serial number, naam aur symbol ke saath ek paper slip print karta hai. Slip 7 seconds ke liye glass window se dikhti hai — confirm karo vote sahi record hua hai. Phir slip cross-verification ke liye sealed box mein gir jati hai."
+        "en": "A small printer next to the EVM prints a paper slip with your candidate's serial number, name, and symbol. The slip is visible for 7 seconds through a glass window  verify your vote was recorded correctly. The slip then drops into a sealed box for cross-verification.",
+        "hi": "EVM के बगल वाला एक छोटा प्रिंटर आपके उम्मीदवार के क्रमांक, नाम और प्रतीक के साथ एक पेपर पर्ची प्रिंट करता है। पर्ची 7 सेकंड के लिए काँच की खिड़की से दिखती है  पुष्टि करें कि आपका वोट सही दर्ज हुआ है। फिर पर्ची क्रॉस-सत्यापन के लिए सीलबंद डिब्बे में गिर जाती है।",
+        "hinglish": "EVM ke saath wala chota printer aapke candidate ka serial number, naam aur symbol ke saath ek paper slip print karta hai. Slip 7 seconds ke liye glass window se dikhti hai  confirm karo vote sahi record hua hai. Phir slip cross-verification ke liye sealed box mein gir jati hai."
       },
       "tip": {
         "en": "VVPAT slips from a randomly chosen booth in each Assembly segment are counted alongside EVM totals to verify results.",
@@ -95,7 +95,7 @@
     }
   ],
   "done": {
-    "icon": "🎉",
+    "icon": "PartyPopper",
     "title": { "en": "You voted!", "hi": "आपने मतदान किया!", "hinglish": "Aap ne vote kar diya!" },
     "subtitle": {
       "en": "That ink mark on your finger means you helped choose your representatives. Take a photo, post it, and bring a friend along next time.",
@@ -104,9 +104,9 @@
     }
   },
   "demo_candidates": [
-    { "id": "A", "name": "Asha Patel", "party": "Party A", "symbol": "🌳" },
-    { "id": "B", "name": "Bhavesh Kumar", "party": "Party B", "symbol": "🌻" },
-    { "id": "C", "name": "Chandni Singh", "party": "Party C", "symbol": "🐘" },
-    { "id": "NOTA", "name": "NOTA — None of the Above", "party": "", "symbol": "🚫" }
+    { "id": "A", "name": "Asha Patel", "party": "Party A", "symbol": "TreePine" },
+    { "id": "B", "name": "Bhavesh Kumar", "party": "Party B", "symbol": "Flower2" },
+    { "id": "C", "name": "Chandni Singh", "party": "Party C", "symbol": "PawPrint" },
+    { "id": "NOTA", "name": "NOTA  None of the Above", "party": "", "symbol": "Ban" }
   ]
 }

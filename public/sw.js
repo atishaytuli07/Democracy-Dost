@@ -40,7 +40,7 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(request.url);
 
-  // Network-only for the chat API — no offline mode for live LLM calls.
+  // Network-only for the chat API  no offline mode for live LLM calls.
   if (url.pathname.startsWith('/api/')) return;
 
   // Stale-while-revalidate for navigations and static assets.
@@ -65,7 +65,7 @@ self.addEventListener('fetch', (event) => {
       const network = await networkPromise;
       if (network) return network;
 
-      // Offline navigation fallback — serve the cached home page.
+      // Offline navigation fallback  serve the cached home page.
       if (request.mode === 'navigate') {
         const fallback = await cache.match('/');
         if (fallback) return fallback;

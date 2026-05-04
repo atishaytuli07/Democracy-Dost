@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { ChevronDown, ChevronUp } from 'lucide-react';
 import hierarchyData from '../../content/hierarchy.json';
 import { useLanguage } from './language-provider';
 import type { Lang } from '@/lib/i18n';
@@ -41,7 +42,9 @@ export function Hierarchy() {
               >
                 <span className="hierarchy__step">{i + 1}</span>
                 <span className="hierarchy__title">{level.title[lang]}</span>
-                <span className="hierarchy__chevron" aria-hidden="true">{isOpen ? '−' : '+'}</span>
+                <span className="hierarchy__chevron" aria-hidden="true">
+                  {isOpen ? <ChevronUp size={20} /> : <ChevronDown size={20} />}
+                </span>
               </button>
               {isOpen && (
                 <div className="hierarchy__detail">

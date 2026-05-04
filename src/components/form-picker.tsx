@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { ArrowLeft } from 'lucide-react';
 import formsData from '../../content/forms.json';
 import { useLanguage } from './language-provider';
 import type { Lang } from '@/lib/i18n';
@@ -22,9 +23,9 @@ const RESTART_LABEL: Record<Lang, string> = {
 };
 
 const BACK_LABEL: Record<Lang, string> = {
-  en: '← Back to question',
-  hi: '← प्रश्न पर वापस',
-  hinglish: '← Question pe wapas',
+  en: 'Back to question',
+  hi: 'प्रश्न पर वापस',
+  hinglish: 'Question pe wapas',
 };
 
 const FIELD_LABELS: Record<Lang, { where: string; documents: string; fee: string; note: string }> = {
@@ -133,7 +134,8 @@ export function FormPicker() {
           className="form-picker__back"
           onClick={() => setView({ kind: 'root' })}
         >
-          {BACK_LABEL[lang]}
+          <ArrowLeft size={16} aria-hidden="true" />
+          {' '}{BACK_LABEL[lang]}
         </button>
       </section>
     );

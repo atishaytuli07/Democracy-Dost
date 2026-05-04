@@ -4,7 +4,7 @@
   "intro": {
     "en": "5 quick questions to find out exactly what you need to do before your next election.",
     "hi": "अगले चुनाव से पहले आपको क्या करना है, यह जानने के लिए 5 त्वरित प्रश्न।",
-    "hinglish": "Apne next election se pehle kya karna hai — ye 5 quick questions se pata chal jayega."
+    "hinglish": "Apne next election se pehle kya karna hai  ye 5 quick questions se pata chal jayega."
   },
   "questions": [
     {
@@ -82,9 +82,9 @@
       "if": { "q1_age": "no" },
       "kb_ref": "004",
       "action": {
-        "en": "Bookmark this app — you can pre-register up to 1 year before turning 18 using Form 6.",
-        "hi": "इस ऐप को बुकमार्क करें — आप 18 वर्ष होने से 1 साल पहले फॉर्म 6 से पूर्व-पंजीकरण कर सकते हैं।",
-        "hinglish": "Is app ko bookmark kar lo — 18 hone se 1 saal pehle Form 6 se pre-register kar sakte ho."
+        "en": "Bookmark this app  you can pre-register up to 1 year before turning 18 using Form 6.",
+        "hi": "इस ऐप को बुकमार्क करें  आप 18 वर्ष होने से 1 साल पहले फॉर्म 6 से पूर्व-पंजीकरण कर सकते हैं।",
+        "hinglish": "Is app ko bookmark kar lo  18 hone se 1 saal pehle Form 6 se pre-register kar sakte ho."
       }
     },
     {
@@ -101,9 +101,9 @@
       "kb_ref": "003",
       "priority": 1,
       "action": {
-        "en": "🚨 First step: file Form 6 on voters.eci.gov.in to get on the electoral roll.",
-        "hi": "🚨 पहला कदम: मतदाता सूची में आने के लिए voters.eci.gov.in पर फॉर्म 6 भरें।",
-        "hinglish": "🚨 Pehla kaam: voters.eci.gov.in pe Form 6 bhar do — voter list mein aane ke liye."
+        "en": "First step: file Form 6 on voters.eci.gov.in to get on the electoral roll.",
+        "hi": "पहला कदम: मतदाता सूची में आने के लिए voters.eci.gov.in पर फॉर्म 6 भरें।",
+        "hinglish": "Pehla kaam: voters.eci.gov.in pe Form 6 bhar do  voter list mein aane ke liye."
       }
     },
     {
@@ -120,9 +120,9 @@
       "if": { "q2_epic": "applied" },
       "kb_ref": "009",
       "action": {
-        "en": "While you wait, download the digital e-EPIC — it works at the polling booth.",
-        "hi": "इंतज़ार करते हुए, डिजिटल e-EPIC डाउनलोड कर लें — यह मतदान केंद्र पर काम करता है।",
-        "hinglish": "Wait karte time digital e-EPIC download kar lo — polling booth pe kaam karta hai."
+        "en": "While you wait, download the digital e-EPIC  it works at the polling booth.",
+        "hi": "इंतज़ार करते हुए, डिजिटल e-EPIC डाउनलोड कर लें  यह मतदान केंद्र पर काम करता है।",
+        "hinglish": "Wait karte time digital e-EPIC download kar lo  polling booth pe kaam karta hai."
       }
     },
     {
@@ -140,9 +140,9 @@
       "kb_ref": "014",
       "priority": 1,
       "action": {
-        "en": "🚨 You moved cities/states — file Form 8 with 'Shifting outside Assembly Constituency' to transfer your registration. Voting in two places is illegal.",
-        "hi": "🚨 आपने शहर/राज्य बदला है — पंजीकरण स्थानांतरित करने के लिए 'विधानसभा क्षेत्र के बाहर स्थानांतरण' विकल्प के साथ फॉर्म 8 भरें। दो जगह मतदान करना गैरकानूनी है।",
-        "hinglish": "🚨 Aapne city/state change ki hai — registration transfer karne ke liye 'Shifting outside Assembly Constituency' option ke saath Form 8 bharo. Do jagah vote dena illegal hai."
+        "en": "You moved cities/states  file Form 8 with 'Shifting outside Assembly Constituency' to transfer your registration. Voting in two places is illegal.",
+        "hi": "आपने शहर/राज्य बदला है  पंजीकरण स्थानांतरित करने के लिए 'विधानसभा क्षेत्र के बाहर स्थानांतरण' विकल्प के साथ फॉर्म 8 भरें। दो जगह मतदान करना गैरकानूनी है।",
+        "hinglish": "Aapne city/state change ki hai  registration transfer karne ke liye 'Shifting outside Assembly Constituency' option ke saath Form 8 bharo. Do jagah vote dena illegal hai."
       }
     },
     {
@@ -167,17 +167,17 @@
       "if": { "q5_representative": "one" },
       "kb_ref": "031",
       "action": {
-        "en": "You know one — find the other. Both shape the laws that affect you.",
-        "hi": "आप एक को जानते हैं — दूसरे को भी ढूंढें। दोनों आपको प्रभावित करने वाले कानून बनाते हैं।",
-        "hinglish": "Ek ko jaante ho — doosre ko bhi dhundo. Dono mil ke woh laws banate hain jo aapko affect karte hain."
+        "en": "You know one  find the other. Both shape the laws that affect you.",
+        "hi": "आप एक को जानते हैं  दूसरे को भी ढूंढें। दोनों आपको प्रभावित करने वाले कानून बनाते हैं।",
+        "hinglish": "Ek ko jaante ho  doosre ko bhi dhundo. Dono mil ke woh laws banate hain jo aapko affect karte hain."
       }
     }
   ],
   "ready_state": {
     "if_all_clear": {
-      "en": "✅ You're voter-ready. Show up on polling day with your EPIC and vote.",
-      "hi": "✅ आप मतदान के लिए तैयार हैं। मतदान दिवस पर अपना EPIC लेकर जाएँ और वोट दें।",
-      "hinglish": "✅ Aap voter-ready ho. Polling day pe EPIC le ke jao aur vote karo."
+      "en": "You're voter-ready. Show up on polling day with your EPIC and vote.",
+      "hi": "आप मतदान के लिए तैयार हैं। मतदान दिवस पर अपना EPIC लेकर जाएँ और वोट दें।",
+      "hinglish": "Aap voter-ready ho. Polling day pe EPIC le ke jao aur vote karo."
     }
   }
 }

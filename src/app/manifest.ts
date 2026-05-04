@@ -2,7 +2,7 @@ import type { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'Democracy Dost — Indian Election Assistant',
+    name: 'Democracy Dost  Indian Election Assistant',
     short_name: 'Democracy Dost',
     description:
       'Interactive guide for Indian school students and first-time voters. Learn the election process, take the voter readiness quiz, and walk through polling day.',

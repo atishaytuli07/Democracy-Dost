@@ -4,13 +4,13 @@
   "kb_ref": "032",
   "intro": {
     "en": "Every election follows the same five phases. From the day it's announced to the day results are declared.",
-    "hi": "हर चुनाव एक ही पाँच चरणों से गुज़रता है — घोषणा के दिन से लेकर परिणाम घोषित होने तक।",
-    "hinglish": "Har election ek hi 5 phases se guzarta hai — announcement ke din se results tak."
+    "hi": "हर चुनाव एक ही पाँच चरणों से गुज़रता है  घोषणा के दिन से लेकर परिणाम घोषित होने तक।",
+    "hinglish": "Har election ek hi 5 phases se guzarta hai  announcement ke din se results tak."
   },
   "phases": [
     {
       "id": "notification",
-      "icon": "📢",
+      "icon": "Megaphone",
       "title": { "en": "Notification", "hi": "अधिसूचना", "hinglish": "Notification" },
       "duration": { "en": "Day 0", "hi": "दिन 0", "hinglish": "Day 0" },
       "description": {
@@ -21,7 +21,7 @@
     },
     {
       "id": "nomination",
-      "icon": "📝",
+      "icon": "ScrollText",
       "title": { "en": "Nomination", "hi": "नामांकन", "hinglish": "Nomination" },
       "duration": { "en": "≈ 7 days", "hi": "≈ 7 दिन", "hinglish": "≈ 7 din" },
       "description": {
@@ -32,18 +32,18 @@
     },
     {
       "id": "campaign",
-      "icon": "🎙️",
+      "icon": "Mic",
       "title": { "en": "Campaign", "hi": "प्रचार", "hinglish": "Campaign" },
       "duration": { "en": "≈ 14 days, ends 48h before poll", "hi": "≈ 14 दिन, मतदान से 48 घंटे पहले समाप्त", "hinglish": "≈ 14 din, polling se 48h pehle khatam" },
       "description": {
-        "en": "Candidates and parties campaign — rallies, door-to-door, social media. The Election Commission enforces the Model Code of Conduct: no caste/communal appeals, no government machinery for campaigns. Campaigning stops 48 hours before polling closes.",
-        "hi": "उम्मीदवार और दल प्रचार करते हैं — रैलियाँ, घर-घर, सोशल मीडिया। निर्वाचन आयोग आदर्श आचार संहिता लागू करता है: कोई जातीय/सांप्रदायिक अपील नहीं, प्रचार के लिए सरकारी मशीनरी नहीं। मतदान बंद होने से 48 घंटे पहले प्रचार बंद।",
-        "hinglish": "Candidates aur parties campaign karte hain — rallies, door-to-door, social media. ECI Model Code of Conduct enforce karta hai: caste/communal appeals nahi, government machinery campaigns ke liye nahi. Polling band hone se 48 ghante pehle campaign band."
+        "en": "Candidates and parties campaign  rallies, door-to-door, social media. The Election Commission enforces the Model Code of Conduct: no caste/communal appeals, no government machinery for campaigns. Campaigning stops 48 hours before polling closes.",
+        "hi": "उम्मीदवार और दल प्रचार करते हैं  रैलियाँ, घर-घर, सोशल मीडिया। निर्वाचन आयोग आदर्श आचार संहिता लागू करता है: कोई जातीय/सांप्रदायिक अपील नहीं, प्रचार के लिए सरकारी मशीनरी नहीं। मतदान बंद होने से 48 घंटे पहले प्रचार बंद।",
+        "hinglish": "Candidates aur parties campaign karte hain  rallies, door-to-door, social media. ECI Model Code of Conduct enforce karta hai: caste/communal appeals nahi, government machinery campaigns ke liye nahi. Polling band hone se 48 ghante pehle campaign band."
       }
     },
     {
       "id": "polling",
-      "icon": "🗳️",
+      "icon": "Vote",
       "title": { "en": "Polling", "hi": "मतदान", "hinglish": "Polling" },
       "duration": { "en": "1 day per phase", "hi": "प्रति चरण 1 दिन", "hinglish": "Per phase 1 din" },
       "description": {
@@ -54,7 +54,7 @@
     },
     {
       "id": "counting",
-      "icon": "📊",
+      "icon": "BarChart3",
       "title": { "en": "Counting", "hi": "मतगणना", "hinglish": "Counting" },
       "duration": { "en": "1 day", "hi": "1 दिन", "hinglish": "1 din" },
       "description": {
